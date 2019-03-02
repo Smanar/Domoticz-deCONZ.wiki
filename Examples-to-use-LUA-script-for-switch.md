@@ -1,5 +1,5 @@
 You have two way to make LUA scripts.
-- make a file called "script_device_**That_You_Want**.lua
+- make a file called "script_device_**That_You_Want**.lua in "/home/pi/domoticz/scripts/lua"
 - go to "Setting" / "More options" / "Event" / "LUA"
 
 ```lua
