@@ -30,7 +30,7 @@ end
 -- Door openend
 if (devicechanged["deCONZ - entry door"] == 'Open') then
     print("Door opened")
-    commandArray['Scene:Lumiere Entree']='On'
+    commandArray['Scene:Entrance Light']='On'
 end
 
 
