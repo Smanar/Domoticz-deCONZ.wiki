@@ -2,6 +2,7 @@ You have two way to make LUA scripts.
 - make a file called "script_device__That_You_Want_.lua
 - go to "Setting" / "More options" / "Event" / "LUA"
 
+```lua
 -- Some LUA exemples
 
 time = os.date("*t")
@@ -43,11 +44,11 @@ if (devicechanged['deCONZ - Switch 1']) then
 		else
 			commandArray['Scene:Light Cordidor'] = 'On'
 		end
-	end
+    end
 end
 
-end
 
 return commandArray
+```
 
 I m using scene, because you can easily set light value, color or temporisation.
