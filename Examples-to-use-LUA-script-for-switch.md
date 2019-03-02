@@ -1,5 +1,5 @@
 You have two way to make LUA scripts.
-- make a file called "script_device__That_You_Want_.lua
+- make a file called "script_device_**That_You_Want**.lua
 - go to "Setting" / "More options" / "Event" / "LUA"
 
 ```lua
