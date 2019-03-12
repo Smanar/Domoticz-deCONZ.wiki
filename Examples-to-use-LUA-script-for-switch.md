@@ -52,3 +52,4 @@ return commandArray
 ```
 
 I m using scene, because you can easily set light value, color or temporisation.
+To see wich one button to use (B1,B2,B3,...), just enable log "Debug info Only".
