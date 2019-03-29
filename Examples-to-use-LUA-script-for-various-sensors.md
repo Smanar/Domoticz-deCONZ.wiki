@@ -37,3 +37,12 @@ end
 
 return commandArray
 ```
+
+**deCONZ - Motion Sensor** : Motion detector name.   
+**working day** : custom device, enabled on working day.   
+**Scene:Morning light** : Scene with light on.
+**Scene:night light** : scene with lower light.   
+**Scene:normal light** : scene witn normmal light.   
+**Scene:Light 2** : Scene with sheduled bulbs.   
+
+Some scene examples.
