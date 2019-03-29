@@ -2,6 +2,10 @@ You have two way to make LUA scripts.
 - make a file called "script_device_**That_You_Want**.lua in "/home/pi/domoticz/scripts/lua"
 - go to "Setting" / "More options" / "Event" / "LUA"
 
+I m using scene, because you can easily set light value, color or temporisation.
+
+Switch management in this plugin have something special, you can't use the native fonction in domoticz for them (activation devices), because this plugin trigger device event for useless information, like battery level. So instead of using trigger event, you need to use button detected
+
 ```lua
 -- Some LUA exemples
 
@@ -24,5 +28,8 @@ end
 return commandArray
 ```
 
-I m using scene, because you can easily set light value, color or temporisation.
+**deCONZ - Switch 1** : switch name
+**deCONZ - Coridor** : Bulb name or group name
+**Scene:Light Cordidor** : scene to set light on with good setting.
+
 To see wich one button to use (B1,B2,B3,...), just enable log "Debug info Only".
