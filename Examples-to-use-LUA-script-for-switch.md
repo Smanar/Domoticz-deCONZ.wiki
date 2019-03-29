@@ -28,8 +28,8 @@ end
 return commandArray
 ```
 
-**deCONZ - Switch 1** : switch name
-**deCONZ - Coridor** : Bulb name or group name
-**Scene:Light Cordidor** : scene to set light on with good setting.
+**deCONZ - Switch 1** : switch name.   
+**deCONZ - Coridor** : Bulb name or group name.   
+**Scene:Light Cordidor** : scene to set light on with good setting.   
 
 To see wich one button to use (B1,B2,B3,...), just enable log "Debug info Only".
