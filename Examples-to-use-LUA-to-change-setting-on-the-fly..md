@@ -1,0 +1,1 @@
+In this example, you can change the sensor sensibility according to schedule.   
