@@ -1,4 +1,8 @@
-A lua script for various sensors.
+You have two way to make LUA scripts.
+- make a file called "script_device_**That_You_Want**.lua in "/home/pi/domoticz/scripts/lua"
+- go to "Setting" / "More options" / "Event" / "LUA"
+
+I m using scene, because you can easily set light value, color or temporisation.   
 
 ```lua
 -- Some LUA exemples
