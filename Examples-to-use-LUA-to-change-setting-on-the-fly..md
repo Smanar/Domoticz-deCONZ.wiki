@@ -2,6 +2,7 @@ In this example, you can change the sensor sensibility according to schedule.
 
 ```lua
 -- demo setting update on the fly
+   
 
 --Special fonction
 function os.capture(cmd, raw)
@@ -42,5 +43,6 @@ if (heure == '13:43') then
     SendJson('http://192.168.1.1:80/api/36E138295E/sensors/15/config','\'{"sensitivity":5}\'')
 end
 ```
+   
 
 We can too use DZ-Event with domoticz.openURL() but I haven't see an advantage in this situation.
