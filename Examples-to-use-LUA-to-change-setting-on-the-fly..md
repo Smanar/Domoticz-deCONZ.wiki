@@ -1,4 +1,4 @@
-In this example, you can change the sensor sensibility according to schedule.   
+In this example, you can change the sensor sensibility according to time.   
 
 ```lua
 -- demo setting update on the fly
