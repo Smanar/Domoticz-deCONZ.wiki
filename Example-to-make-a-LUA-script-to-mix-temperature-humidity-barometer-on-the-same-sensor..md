@@ -22,7 +22,6 @@ if (devicechanged['deCONZ - pression']) then
 	h = otherdevices_humidity['deCONZ - Humidity']..';'..otherdevices_svalues['deCONZ - Humidity']
 	t = tostring(round(tonumber(otherdevices_temperature['deCONZ - Temperature']),1))
 	p = otherdevices_svalues['deCONZ - pression']
-	print('20|0|'..t..';'..h..';'..p)
 	--Set new value
 	commandArray['UpdateDevice'] = '75|0|'..t..';'..h..';'..p
 	
@@ -30,6 +29,7 @@ end
 
 return commandArray
 ```
+   
 
 "75" is the Idx of the created sensor.   
 "deCONZ - Humidity" is humidity device.   
