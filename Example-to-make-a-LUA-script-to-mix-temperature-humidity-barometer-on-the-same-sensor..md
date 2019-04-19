@@ -1,6 +1,6 @@
 Create a virtual device with "Temperature/humidity/barometer" as type.
 
-In this script we are only looking for temperature sensor, because we have the 3 notifications in same time, and baromter is always the last.
+In this script we are only looking for barometer sensor, because we have the 3 notifications in same time, and barometer is always the last.
 
 ```lua
 commandArray = {}
