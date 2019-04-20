@@ -36,4 +36,6 @@ return commandArray
 "deCONZ - Temperature" is temperature device.   
 "deCONZ - Pression" is barometer device.   
 
+If you want to hide the 3th first devices, you can add a '$' in front of their name, they will not be shown in the switches or utility tab.   
+
 I don't know why but otherdevices_barometer['yourdevice'] haven't worked on my Domoticz version.
