@@ -47,6 +47,7 @@ return commandArray
 
 A scene examples with a 5mn timer.
 ![scene1](https://user-images.githubusercontent.com/20152487/55224373-a902d400-5210-11e9-971f-6d8d3a80803e.jpg)
+   
 
 **Remark on the presence detector.**   
 The Xioami motion detector in reality isn't a motion detector, but more a presence detector. So It's a better idea to check when it trigger "off" than when it trigger "on".   
