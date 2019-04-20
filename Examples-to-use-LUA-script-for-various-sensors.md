@@ -47,3 +47,24 @@ return commandArray
 
 A scene examples with a 5mn timer.
 ![scene1](https://user-images.githubusercontent.com/20152487/55224373-a902d400-5210-11e9-971f-6d8d3a80803e.jpg)
+
+**Remark on the presence detector.**
+The Xioami motion detector in reality isn't a motion detector, but more a presence detector. So It's a better idea to check when it trigger "off" than when it trigger "on".   
+
+First increase the time duration with something like :
+`curl -H 'Content-Type: application/json' -X PUT -d '{"duration": 300}' http://192.168.1.1:80/api/36E138295E/sensors/5/config`
+And use this kind of script
+
+```lua
+if devicechanged['deCONZ - Motion Sensor'] then
+    if devicechanged['deCONZ - Motion Sensor'] == 'On' then
+        print("Detecteur active")
+        commandArray['deCONZ - Bulb']='On'
+    else
+        print("Detecteur Desactive")
+        if (otherdevices['deCONZ - Bulb']== 'On') then
+            commandArray['deCONZ - Bulb']='Off'
+        end
+    end
+end
+```
