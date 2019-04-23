@@ -16,7 +16,7 @@ function round(value, digits)
 end
 
 --Mixed sensor for Humidity/Temperature/Pression
-if (devicechanged['deCONZ - pression']) then
+if devicechanged['deCONZ - pression'] or devicechanged['deCONZ - Temperature'] or devicechanged['deCONZ - Humidity'] then
 	print ('Update Mixed sensor')
 	--Get all values
 	h = otherdevices_humidity['deCONZ - Humidity']..';'..otherdevices_svalues['deCONZ - Humidity']
