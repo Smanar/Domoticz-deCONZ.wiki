@@ -48,6 +48,7 @@ The plugin make 3 devices :
 Température Shower.   
 hygrométrie Shower.   
 baromètre Shower.   
+
 Rename them to :   
 $Température Shower   
 $hygrométrie Shower   
