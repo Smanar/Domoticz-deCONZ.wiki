@@ -40,7 +40,7 @@ If you want to hide the 3th first devices, you can add a '$' in front of their n
 
 I don't know why but otherdevices_barometer['yourdevice'] haven't worked on my Domoticz version.
 
-# Better solution
+**Better solution**
 
 Or you have a better script in DZevent, all is automatic, you just need to change devices name and create a custom device with the same name.
 
