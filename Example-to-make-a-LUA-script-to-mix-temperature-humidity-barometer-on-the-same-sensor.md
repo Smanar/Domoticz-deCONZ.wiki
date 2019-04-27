@@ -39,3 +39,18 @@ return commandArray
 If you want to hide the 3th first devices, you can add a '$' in front of their name, they will not be shown in the switches or utility tab.   
 
 I don't know why but otherdevices_barometer['yourdevice'] haven't worked on my Domoticz version.
+
+Or a better script in DZevent, all is automatic, you just need to change devices name and create a custom device with the same name.
+
+The plugin make 3 devices :
+Température Shower.
+hygrométrie Shower.
+baromètre Shower.
+Rename them to :
+$Température Shower
+$hygrométrie Shower
+$baromètre Shower
+
+And make a virtual device THB called Shower.
+
+https://github.com/papo-o/domoticz_scripts/blob/master/dzVents/scripts/xiaomiTHBsensors.lua
