@@ -55,5 +55,4 @@ $hygrométrie Shower
 $baromètre Shower   
 
 And make a virtual device THB called Shower.
-
-[Domoticz Scripts](https://github.com/papo-o/domoticz_scripts/blob/master/dzVents/scripts/xiaomiTHBsensors.lua)
+Script url : [Domoticz Scripts](https://github.com/papo-o/domoticz_scripts/blob/master/dzVents/scripts/xiaomiTHBsensors.lua)
