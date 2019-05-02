@@ -42,7 +42,7 @@ I don't know why but otherdevices_barometer['yourdevice'] haven't worked on my D
 
 **Better solution**
 
-Or you have a better script in DZevent make by papoo, all is automatic, you just need to change devices name and create a custom device with the same name.
+Or you have a better alternative, a script in DZevent make by papoo, all is automatic, you just need to change devices name and create a custom device with the same name.
 
 The plugin make 3 devices :   
 Température Shower.   
