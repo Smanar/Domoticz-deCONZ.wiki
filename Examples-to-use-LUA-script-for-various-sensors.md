@@ -36,7 +36,7 @@ if (devicechanged["deCONZ - entry door"] == 'Open') then
 end
 
 -- Room sensor
-if devicechanged['deCONZ - Vibration Sensor'] then
+if devicechanged['deCONZ - Vibration Sensor'] == 'Vibrate' then
     if tonumber(otherdevices_svalues['deCONZ - Light Room']) > 50 then
 	print("Dim room light")
 	commandArray['Scene:dim room'] = 'On'
