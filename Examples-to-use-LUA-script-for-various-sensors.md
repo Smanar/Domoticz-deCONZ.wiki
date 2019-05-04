@@ -35,6 +35,14 @@ if (devicechanged["deCONZ - entry door"] == 'Open') then
     commandArray['Scene:Entrance Light']='On'
 end
 
+-- Room sensor
+if devicechanged['deCONZ - Vibration Sensor'] then
+    if tonumber(otherdevices_svalues['deCONZ - Light Room']) > 50 then
+	print("Dim room light")
+	commandArray['Scene:dim room'] = 'On'
+	end
+end
+
 return commandArray
 ```
 
@@ -44,6 +52,7 @@ return commandArray
 **Scene:night light** : scene with lower light.   
 **Scene:normal light** : scene witn normmal light.   
 **Scene:Light 2** : Scene with sheduled bulbs.   
+**dim room** : Scene with decreasing light level in room.   
 
 A scene examples with a 5mn timer.
 ![scene1](https://user-images.githubusercontent.com/20152487/55224373-a902d400-5210-11e9-971f-6d8d3a80803e.jpg)
