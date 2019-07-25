@@ -53,7 +53,7 @@ Rename them to :
 - $Hygrométrie Shower   
 - $Baromètre Shower   
 
-And make a virtual device THB called Shower.   
+And make a virtual device THB called **Shower** .   
 Script url : [Domoticz Scripts](https://github.com/papo-o/domoticz_scripts/blob/master/dzVents/scripts/xiaomiTHBsensors.lua)
 
 For the moment this script is in french, so you need to respect the name.
