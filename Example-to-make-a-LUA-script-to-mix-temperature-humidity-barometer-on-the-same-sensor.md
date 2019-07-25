@@ -1,4 +1,4 @@
-Create a virtual device with "Temperature/humidity/barometer" as type.
+Create a virtual device with "Temperature/humidity/barometer" as type. The device ID is 75 in this exemple.
 
 
 ```lua
