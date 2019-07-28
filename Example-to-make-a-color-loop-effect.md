@@ -33,3 +33,7 @@ return commandArray
 ```
 
 Don't forget, to edit the IP adress, your API key, and the device id (50 in this example).
+
+You can too specify chnage speed with adding in json : "colorloopspeed":255
+
+> Specifies the speed of a colorloop. 1 = very fast, 255 = very slow (default: 15). This parameter only has an effect when it is called together with effect colorloop.
