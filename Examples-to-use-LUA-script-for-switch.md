@@ -33,3 +33,23 @@ return commandArray
 **Scene:Light Cordidor** : scene to set light on with good setting.   
 
 To see wich one button to use (B1,B2,B3,...), just enable log "Debug info Only".
+
+
+Another exemple to gradually dim your lights with 1 button press (with kepping the button pressed, long press). This exemple is not finished, it's just to show a method but remember you can too use phoson that have lot of options.
+
+```lua
+--Ikea remote
+if (devicechanged['deCONZ - TRÅDFRI remote control'] == 'L +')  then
+    a = otherdevices_svalues['deCONZ - chambre']
+    a = tonumber(a) + 5
+    commandArray['deCONZ - chambre'] = 'Set Level: '..a
+end
+-- bulb
+if (devicechanged['deCONZ - chambre'])  then
+    if (otherdevices['deCONZ - TRÅDFRI remote control'] == 'L +') then
+        a = otherdevices_svalues['deCONZ - chambre']
+        a = tonumber(a) + 5
+        commandArray['deCONZ - chambre'] = 'Set Level: '..a
+    end
+end
+```
