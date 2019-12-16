@@ -39,17 +39,17 @@ Another exemple to gradually dim your lights with 1 button press (with kepping t
 
 ```lua
 --Ikea remote
-if (devicechanged['deCONZ - TRÅDFRI remote control'] == 'L +')  then
-    a = otherdevices_svalues['deCONZ - chambre']
+if (devicechanged['deCONZ - remote control'] == 'L +')  then
+    a = otherdevices_svalues['deCONZ - Room']
     a = tonumber(a) + 5
-    commandArray['deCONZ - chambre'] = 'Set Level: '..a
+    commandArray['deCONZ - Room'] = 'Set Level: '..a
 end
 -- bulb
-if (devicechanged['deCONZ - chambre'])  then
-    if (otherdevices['deCONZ - TRÅDFRI remote control'] == 'L +') then
-        a = otherdevices_svalues['deCONZ - chambre']
+if (devicechanged['deCONZ - Room'])  then
+    if (otherdevices['deCONZ - remote control'] == 'L +') then
+        a = otherdevices_svalues['deCONZ - Room']
         a = tonumber(a) + 5
-        commandArray['deCONZ - chambre'] = 'Set Level: '..a
+        commandArray['deCONZ - Room'] = 'Set Level: '..a
     end
 end
 ```
