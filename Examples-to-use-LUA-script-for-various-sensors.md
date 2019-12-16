@@ -55,7 +55,7 @@ return commandArray
 **dim room** : Scene with decreasing light level in room, et set it to off after 10mn.   
 
 A scene examples with a 5mn timer.
-![scene1](https://user-images.githubusercontent.com/20152487/55224373-a902d400-5210-11e9-971f-6d8d3a80803e.jpg)
+![scene1](https://user-images.githubusercontent.com/20152487/70930580-d4934c00-2035-11ea-98ef-143b41b2e0fc.jpg)
    
 
 **Remark on the presence detector.**   
