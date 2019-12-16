@@ -40,7 +40,7 @@ local heure = os.date("%H:%M")
 
 if (heure == '13:43') then
     print('Setting sensor sensitivity to 5')
-    SendJson('http://192.168.1.1:80/api/787E1E274E/sensors/15/config','\'{"sensitivity":5}\'')
+    SendJson('http://192.168.1.1:80/api/787EE274E/sensors/15/config','\'{"sensitivity":5}\'')
 end
 ```
    
