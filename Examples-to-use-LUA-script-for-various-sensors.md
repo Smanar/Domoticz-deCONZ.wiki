@@ -62,7 +62,7 @@ A scene examples with a 5mn timer.
 The Xioami motion detector in reality isn't a motion detector, but more a presence detector. So It's a better idea to check when it trigger "off" than when it trigger "on".   
 
 First increase the time duration with something like :   
-`curl -H 'Content-Type: application/json' -X PUT -d '{"duration": 300}' http://192.168.1.1:80/api/36E138295E/sensors/5/config`   
+`curl -H 'Content-Type: application/json' -X PUT -d '{"duration": 300}' http://192.168.1.1:80/api/63E7882BAE/sensors/5/config`   
 And use this kind of script:   
 
 ```lua
