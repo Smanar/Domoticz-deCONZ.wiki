@@ -1,4 +1,5 @@
 This code permit to have both information but using the same widget.   
+Just remember deconz will create 2 widget with the same name, so rename the orientation one, for exemple here "deCONZ - Vibration Sensor2".   
 
 ```lua
 
