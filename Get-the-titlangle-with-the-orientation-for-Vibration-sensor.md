@@ -8,7 +8,7 @@ if (devicechanged['deCONZ - Vibration Sensor2']) then
     print ( '*********** Vibration detector2')
     s = otherdevices_svalues['deCONZ - Vibration Sensor2']
     n = devicechanged_ext["nvalue"]
-    print ( 'nValue '..tostring(n)..' sValue '..tostring(s) ) 
+    print ( 'Titlangle: '..tostring(n)..' Orientation: '..tostring(s) ) 
 end
 
 ```
