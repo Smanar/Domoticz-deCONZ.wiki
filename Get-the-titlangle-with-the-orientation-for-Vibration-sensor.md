@@ -1,4 +1,6 @@
 This code permit to have both information but using the same widget.   
+
+Can use the same method for raw value for the cube.   
 Just remember deconz will create 2 widgets with the same name for the Xiaomi/Aqara cube, so rename the orientation one.   
 
 ```lua
