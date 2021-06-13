@@ -1,5 +1,5 @@
 This code permit to have both information but using the same widget.   
-Just remember deconz will create 2 widgets with the same name, so rename the orientation one, for exemple here "deCONZ - Vibration Sensor2".   
+Just remember deconz will create 2 widgets with the same name for the Xiaomi/Aqara cube, so rename the orientation one.   
 
 ```lua
 
