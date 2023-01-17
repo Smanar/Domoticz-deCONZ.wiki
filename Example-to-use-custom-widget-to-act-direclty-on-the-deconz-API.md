@@ -63,6 +63,6 @@ url="http://${DeconzIP}/api/${DeconzAPIkey}/sensors${THidx}/${2}/config"
 
 ```
 
-And a sample to use it in Domoticz, On this sample the widget is used to enable or disable a thermostat display.
+And a sample to use it in Domoticz, on this sample the widget is used to enable or disable a thermostat display.
 
 ![domoticz_widget](https://user-images.githubusercontent.com/20152487/212846882-974d6426-3fde-42f6-8e85-a3b5777edfeb.png)
