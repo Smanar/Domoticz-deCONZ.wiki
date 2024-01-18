@@ -16,3 +16,5 @@ Then on next plugin start you will have a new widget, it happen only if you have
 
 If you want to be able to set the alarm state using domoticz, set the "code0" too, on this widget description.
 ![domoticz_alarm_device](https://user-images.githubusercontent.com/20152487/214060392-7bbf9e39-8490-4a10-bd44-ccdb82c0435d.png)
+
+More information to integrate a Keypad to the Domoticz Alarm System here https://www.domoticz.com/wiki/Alarm_Setup    
